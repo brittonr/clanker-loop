@@ -124,7 +124,7 @@ pub fn cleanup_temp_files(max_age: std::time::Duration) {
 }
 
 fn temp_output_dir() -> PathBuf {
-    let dir = std::env::temp_dir().join("clankers-tool-output");
+    let dir = std::env::temp_dir().join("clanker-tool-output");
     let _ = std::fs::create_dir_all(&dir);
     dir
 }

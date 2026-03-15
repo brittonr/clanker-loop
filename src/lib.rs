@@ -1,4 +1,4 @@
-//! Iterative loop execution engine for clankers.
+//! Iterative loop execution engine.
 //!
 //! Provides three loop kinds that an agent can use for repetitive work:
 //!
